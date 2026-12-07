@@ -1,0 +1,5 @@
+Kriya SoC (KY-CPU-08), public reference design
+Copyright 2026 the Kriya authors listed in AUTHORS.md
+
+This product includes the Kriya SoC design as taped out on the SCL 0.8 um MPW (design OS0204).
+The Kriya CPU core RTL is not included; rtl/core_model/ holds a behavioural model of it.

@@ -9,7 +9,7 @@ Expected last line: `RESULT: ALL PASS with the behavioural model`.
 
 ## 2. Ask for the core RTL
 Open an issue in this repository titled "Core RTL request" with who you are and what you want to build
-(research, teaching, a new chip). The owners will reply with the terms. Licence terms are still being decided.
+(research, teaching, a new chip). The owners will reply with the terms. Core licence terms are still being decided; this repository itself is Apache-2.0.
 
 ## 3. Run the same tests on the core RTL
     git clone <kriya-core URL you were given> ../kriya-core

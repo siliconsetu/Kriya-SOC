@@ -39,5 +39,7 @@ Single suites:
   are names only.
 
 ## Status and licence
-PRELIMINARY: the chip is in fabrication; nothing has been measured on silicon yet. Licence to be decided; until a
-licence file is added, all rights are reserved by the authors listed in AUTHORS.md.
+PRELIMINARY: the chip is in fabrication; nothing has been measured on silicon yet.
+Licensed under the Apache License 2.0 (see LICENSE and NOTICE). The licence covers this repository only; the CPU core
+RTL is not part of it and is licensed separately by its owners (docs/GETTING_THE_CORE.md). The name "Kriya" is not
+licensed for use on other chips.
