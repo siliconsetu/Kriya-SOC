@@ -1,8 +1,11 @@
-# Kriya authors (record of contributions; not a licence or ownership statement)
-CPU core (base processor and its evolution to Base-Core-v0.22) : <name>, <name>   (joint work, before Kriya)
-Kriya SoC integration, program store, data bus, memory map    : <name>
-Chip top, pinout, pad frame                                     : <name>
-Verification (RTL tests, chip-level tests, core model)          : <name>
-Physical design and OS0204 submission                           : <name>
-Datasheet and documentation                                     : <name>
-Agreed by: <name>, <name>, <date>
+# Kriya authors (Contributions, not a license or ownership
+
+A record of who contributed what. This file is not a licence or an ownership statement.
+
+| Contribution | Author (GitHub) |
+|---|---|
+| Base CPU core and behavioural core model | [VigneshRavisekar](https://github.com/VigneshRavisekar) |
+| SoC integration, chip top, pinout, pad frame | [manopers47](https://github.com/manopers47) |
+| Physical design support package | [manopers47](https://github.com/manopers47) |
+| Datasheet and documentation | [manopers47](https://github.com/manopers47) |
+
